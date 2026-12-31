@@ -1,7 +1,0 @@
-Blinkit [workable:blinkit] HTTPError: HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/blinkit?details=true
-Flipkart [workable:flipkart] HTTPError: HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/flipkart?details=true
-Myntra [workable:myntra] HTTPError: HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/myntra?details=true
-Ola [workable:olacabs] HTTPError: HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/olacabs?details=true
-PhonePe [workable:phonepe] HTTPError: HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/phonepe?details=true
-Zepto [workable:zepto] HTTPError: HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/zepto?details=true
-Zomato [workable:zomato] HTTPError: HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/zomato?details=true

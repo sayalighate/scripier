@@ -94,11 +94,11 @@ INTERN_TITLE = [
 FRESHER_TITLE = [
     r"\bfreshers?\b", r"\btrainee\b", r"\bgraduate\b", r"\bnew\s+grad", r"\bentry[\s-]?level\b", r"\bcampus\b",
     r"\bjunior\b", r"\bjr\.?\b", r"\buniversity\b", r"\bearly\s+career\b", r"\b(?:20(?:24|25|26|27))\s+(?:batch|grad)",
-    r"\b(?:sde|swe|engineer|developer|mts)[\s-]*(?:i|1)\b(?!\s*i)", r"\blevel\s*(?:i|1)\b", r"\bl[1-2]\b",
+    r"\b(?:sde|swe|engineer|developer|mts)[\s-]*(?:i|1)\b(?!\s*i)", r"\blevel\s*(?:i|1)\b", r"\bl1\b",
     r"\bassociate\s+(?:software|engineer|developer|ml|ai|data)", r"\bgraduate\s+engineer",
 ]
 EXPERIENCED_TITLE = [
-    r"\b(?:sde|swe|engineer|developer|mts)[\s-]*(?:ii|2)\b", r"\blevel\s*(?:ii|2)\b", r"\bl3\b",
+    r"\b(?:sde|swe|engineer|developer|mts)[\s-]*(?:ii|2)\b", r"\blevel\s*(?:ii|2)\b", r"\bl[23]\b",
     r"\bmid[\s-]?level\b",
 ]
 # Minimum-years range accepted for the "experienced" list (you have ~2 YOE).

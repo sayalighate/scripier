@@ -121,8 +121,10 @@ def level_for(title: str, desc: str, hint: str = "") -> tuple[str | None, str]:
         return "intern", "Internship"
     years, snip = experience_years(desc)
     if _FRESHER.search(title) or "university" in h or "entry" in h or "graduate" in h:
-        if years is not None and years > 2:
+        if years is not None and years > config.EXP_MAX_YEARS:
             return None, snip
+        if years is not None and years >= config.EXP_MIN_YEARS:
+            return "experienced", snip  # junior-sounding title but asks for 1-3 years
         return "fresher", snip or "Entry level"
     if years is not None:
         if years < config.EXP_MIN_YEARS:

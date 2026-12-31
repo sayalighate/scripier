@@ -93,7 +93,25 @@ def write_outputs(rows: list[dict], errors: list[str]) -> list[dict]:
     return rows
 
 
-def run(only_ats: set[str] | None = None, only_company: str | None = None, limit: int | None = None) -> int:
+def _load_previous(skip_companies: set[str]) -> list[dict]:
+    """Rows from the last all_matches.csv, minus companies being re-scraped now."""
+    path = OUT / "all_matches.csv"
+    if not path.exists():
+        return []
+    track_of = {v["label"]: k for k, v in config.TRACKS.items()}
+    level_of = {v: k for k, v in config.LEVELS.items()}
+    out = []
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            if r["company"] in skip_companies or r["track"] not in track_of or r["level"] not in level_of:
+                continue
+            r["_track"], r["_level"] = track_of[r["track"]], level_of[r["level"]]
+            out.append(r)
+    return out
+
+
+def run(only_ats: set[str] | None = None, only_company: str | None = None, limit: int | None = None,
+        merge: bool | None = None) -> int:
     companies = load_companies()
     if only_ats:
         companies = [c for c in companies if c["ats"] in only_ats]
@@ -129,6 +147,12 @@ def run(only_ats: set[str] | None = None, only_company: str | None = None, limit
             if i % config.SAVE_EVERY == 0:
                 write_outputs(rows, errors)  # refresh the per-level CSVs mid-run
 
+    if merge is None:
+        merge = bool(only_ats or only_company or limit)  # partial run: keep everyone else's results
+    if merge:
+        prev = _load_previous({c["name"] for c in companies})
+        print(f"Merging with {len(prev)} rows kept from the previous run (use --replace to overwrite).")
+        rows = prev + rows
     rows = write_outputs(rows, errors)
 
     print(f"\nDone in {time.time() - t0:.0f}s. Scanned {total_jobs} jobs, kept {len(rows)}.")

@@ -2,7 +2,7 @@
 
     python -m scraper run                      # scrape all companies -> output/*.csv
     python -m scraper run --ats greenhouse     # only some ATS types (comma separated)
-    python -m scraper run --company razorpay   # only companies whose name contains this
+    python -m scraper run --company razorpay   # only companies whose name contains this (merged into outputs)
     python -m scraper discover                 # find ATS slugs for data/candidates.txt
     python -m scraper discover --only "Zeta,CRED"
     python -m scraper add "Company Name" lever companyslug
@@ -23,6 +23,7 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--ats", help="comma-separated ATS filter, e.g. greenhouse,lever")
     r.add_argument("--company", help="substring filter on company name")
     r.add_argument("--limit", type=int, help="only the first N companies (quick test)")
+    r.add_argument("--replace", action="store_true", help="with filters: overwrite outputs instead of merging")
 
     d = sub.add_parser("discover", help="probe ATS APIs to find company slugs")
     d.add_argument("--only", help="comma-separated candidate names to (re)probe")
@@ -37,7 +38,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "run":
         from .main import run
         ats = set(args.ats.split(",")) if args.ats else None
-        return run(ats, args.company, args.limit)
+        return run(ats, args.company, args.limit, False if args.replace else None)
     if args.cmd == "discover":
         from .discover import discover
         only = [x.strip() for x in args.only.split(",")] if args.only else None
