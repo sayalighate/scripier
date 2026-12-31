@@ -1,0 +1,473 @@
+name,ats,slug,jobs
+3Y Health,ashby,3y-health,28
+Abnormal AI,ashby,Abnormal.ai,75
+AiPrise,ashby,aiprise,20
+Airbyte,ashby,airbyte,8
+Airwallex,ashby,airwallex,518
+Amplitude,ashby,amplitude,50
+Andela,ashby,andela,0
+Anyscale,ashby,anyscale,21
+Astra Security,ashby,astra,6
+Astronomer,ashby,astronomer,14
+Atlan,ashby,atlan,6
+Atlys,ashby,atlys,26
+Avoca,ashby,avoca,8
+Axelera AI,ashby,axelera,29
+Baseten,ashby,baseten,116
+Bidgely,ashby,bidgely-inc,16
+BJAK,ashby,bjakcareer,1545
+Bolna,ashby,bolna,12
+Boomi,ashby,boomi,0
+Bounce,ashby,bounce,8
+Broccoli AI,ashby,broccoli,17
+Bureau,ashby,bureau,18
+BusPatrol,ashby,buspatrol,29
+Cerebras Systems,ashby,cerebras,109
+CertifyOS,ashby,certifyos,18
+Character.AI,ashby,character,0
+Clarion Technologies,ashby,clarion,10
+Clera,ashby,clera,240
+ClickHouse,ashby,clickhouse,230
+CodeRabbit,ashby,coderabbit,53
+Cohere,ashby,cohere,139
+Commure,ashby,commure,63
+Composio,ashby,composio,18
+Confluent,ashby,confluent,0
+CynLr,ashby,cynlr,43
+Dataleap,ashby,dataleap,7
+Decagon,ashby,decagon,86
+DeepSource,ashby,deepsource,0
+Delinea,ashby,delinea,77
+Demandbase,ashby,demandbase,13
+Ditto Insurance,ashby,ditto,6
+Docker,ashby,docker,28
+ElevenLabs,ashby,elevenlabs,67
+Ema,ashby,ema,37
+Envoy Global,ashby,envoy,25
+Even Healthcare,ashby,even,6
+Gainsight,ashby,gainsight,28
+Gen Digital,ashby,gen-digital,74
+Giga ML,ashby,gigaml,33
+Granica,ashby,granica,10
+Harvey,ashby,harvey,325
+Hex,ashby,hex,40
+Hyde,ashby,hyde,6
+Illumio,ashby,illumio,95
+Interview Kickstart,ashby,interview-kickstart,12
+Jellyfish,ashby,jellyfishcareers,71
+Kandou AI,ashby,kandou-ai,43
+Kiwi,ashby,kiwi,4
+Kong,ashby,kong,139
+LangChain,ashby,langchain,100
+Leap Scholar,ashby,leap,9
+Lightspeed,ashby,lightspeed,10
+Linear,ashby,linear,31
+Lio,ashby,lio,38
+Litmus,ashby,litmus,34
+LiveRamp,ashby,liveramp-inc,41
+LlamaIndex,ashby,llamaindex,5
+Loom,ashby,loom,0
+Lyzr,ashby,lyzr,22
+Mercor,ashby,mercor,98
+Miro,ashby,miro,0
+Modal,ashby,modal,73
+Nanonets,ashby,nanonets,0
+Navi,ashby,navi,5
+Netgear,ashby,netgear,47
+Netspend,ashby,netspend-careers-page,20
+Neuroscale AI,ashby,neuroscale,10
+Notion,ashby,notion,174
+OpenAI,ashby,openai,875
+OpenGov,ashby,opengov,73
+Paddle,ashby,paddle,13
+Pear VC portfolio,ashby,pear-vc,107
+Perplexity,ashby,perplexity,153
+Pilgrim,ashby,pilgrim,15
+Pinecone,ashby,pinecone,10
+Plaid,ashby,plaid,123
+Plane,ashby,plane,37
+PostHog,ashby,posthog,6
+Protegrity,ashby,protegrity,5
+qlub,ashby,qlub,33
+Railway,ashby,railway,7
+Ramp,ashby,ramp,176
+Rearc,ashby,rearc,7
+Redis,ashby,redis,25
+Refold AI,ashby,refoldai,14
+Render,ashby,render,48
+River,ashby,river,5
+Runway,ashby,runway,3
+Sardine,ashby,sardine,34
+Sarvam AI,ashby,sarvam,48
+Scaler,ashby,scaler,3
+ScienceLogic,ashby,sciencelogic,0
+SentiLink,ashby,sentilink,53
+ServiceTitan,ashby,servicetitan,76
+Sierra,ashby,sierra,196
+SiFive,ashby,sifive,0
+SigNoz,ashby,signoz,11
+Smallest.ai,ashby,smallest,2
+Snowflake,ashby,snowflake,390
+Sophos,ashby,sophos,105
+SpotDraft,ashby,spotdraft,7
+Supabase,ashby,supabase,76
+SurveyMonkey,ashby,surveymonkey,31
+Synthesia,ashby,synthesia,14
+Tekion,ashby,tekion,44
+Tekion Corp,ashby,tekion,44
+Temporal,ashby,temporal,97
+Thera,ashby,thera,6
+Thoughtworks,ashby,thoughtworks,46
+UiPath,ashby,uipath,104
+Unify,ashby,unify,13
+UptimeAI,ashby,uptimeai,28
+Velotio Technologies,ashby,velotio,0
+Weaviate,ashby,weaviate,1
+Writer,ashby,writer,46
+Yotta,ashby,yotta,4
+Zapier,ashby,zapier,1
+Zip,ashby,zip,111
+6sense,greenhouse,6sense,33
+AB InBev,greenhouse,abinbev,47
+Accelerate People,greenhouse,acceleratepeople,1
+Adyen,greenhouse,adyen,190
+Affirm,greenhouse,affirm,195
+Agoda,greenhouse,agoda,286
+Airbnb,greenhouse,airbnb,197
+Airtable,greenhouse,airtable,10
+Anaplan,greenhouse,anaplan,127
+Anthropic,greenhouse,anthropic,735
+Appian,greenhouse,appian,155
+Asana,greenhouse,asana,117
+Backbase,greenhouse,workatbackbase,44
+Boku,greenhouse,boku,13
+Branch Metrics,greenhouse,branch,9
+Braze,greenhouse,braze,383
+Brex,greenhouse,brex,283
+Calendly,greenhouse,calendly,2
+Canonical,greenhouse,canonical,319
+Capco,greenhouse,capco,659
+Careem,greenhouse,careem,7
+Celigo,greenhouse,celigo,13
+Celonis,greenhouse,celonis,240
+Chargepoint,greenhouse,chargepoint,33
+Chime,greenhouse,chime,75
+Cloudflare,greenhouse,cloudflare,534
+CloudSEK,greenhouse,cloudsek,17
+Cockroach Labs,greenhouse,cockroachlabs,7
+Coinbase,greenhouse,coinbase,211
+Collibra,greenhouse,collibra,18
+CommerceIQ,greenhouse,commerceiq,14
+Commvault,greenhouse,commvault,53
+ConnectWise,greenhouse,connectwise,56
+Contentstack,greenhouse,contentstack,14
+CrashPlan,greenhouse,crashplan,2
+Cresta,greenhouse,cresta,57
+Crunchyroll,greenhouse,crunchyroll,85
+Dailyhunt,greenhouse,verse,6
+Databricks,greenhouse,databricks,683
+Datadog,greenhouse,datadog,373
+Dataiku,greenhouse,dataiku,33
+DeepIntent,greenhouse,deepintent,39
+Deliveroo,greenhouse,deliveroo,180
+Diligent,greenhouse,diligentcorporation,8
+Domino Data Lab,greenhouse,dominodatalab,12
+Dremio,greenhouse,dremio,9
+Druva,greenhouse,druva,19
+Druva Inc,greenhouse,druva,19
+DRW,greenhouse,drweng,138
+EarnIn,greenhouse,earnin,31
+Easyship,greenhouse,easyship,19
+Elastic,greenhouse,elastic,296
+Energy Exemplar,greenhouse,energyexemplarllc,42
+Enterpret,greenhouse,enterpret,16
+Equal Experts,greenhouse,equalexperts,17
+Fastly,greenhouse,fastly,49
+Figma,greenhouse,figma,152
+Fivetran,greenhouse,fivetran,170
+Fluxon,greenhouse,fluxon,10
+Galaxy Digital,greenhouse,galaxydigitalservices,57
+GHX,greenhouse,globalhealthcareexchangeinc,23
+GitLab,greenhouse,gitlab,244
+Glance,greenhouse,glance,24
+Glean,greenhouse,gleanwork,112
+Grafana Labs,greenhouse,grafanalabs,92
+Graviton Research Capital,greenhouse,gravitonresearchcapital,16
+Groww,greenhouse,groww,9
+Groww Tech,greenhouse,groww,9
+Guidepoint,greenhouse,guidepoint,107
+HackerRank,greenhouse,hackerrank,30
+Harness,greenhouse,harnessinc,56
+HighRadius,greenhouse,highradius,58
+HubSpot,greenhouse,hubspotjobs,32
+Hudson River Trading,greenhouse,wehrtyou,76
+IMC Trading,greenhouse,imc,142
+InMobi,greenhouse,inmobi,55
+Instawork,greenhouse,instawork,51
+Insurity,greenhouse,insurityindia,29
+Invisible Technologies,greenhouse,invisibletech,20
+Ivalua,greenhouse,ivalua,28
+Jane Street,greenhouse,janestreet,212
+Jumio,greenhouse,jumio,12
+Jump Trading,greenhouse,jumptrading,58
+Karya,greenhouse,karya,35
+Labelbox,greenhouse,labelbox,14
+Lynx Analytics,greenhouse,lynxanalytics,9
+Max Secure Software,greenhouse,maxsecure,0
+McAfee,greenhouse,mcafee,3
+Mercari,greenhouse,mercari,0
+Mercury,greenhouse,mercury,54
+Mesh,greenhouse,mesh,23
+Mixpanel,greenhouse,mixpanel,42
+Modulr,greenhouse,modulrfinance,20
+MongoDB,greenhouse,mongodb,432
+Mozilla,greenhouse,mozilla,119
+Narvar,greenhouse,narvar,7
+Nasdaq,greenhouse,nasdaq,136
+Naukri,greenhouse,naukri,0
+Netlify,greenhouse,netlify,2
+Netskope,greenhouse,netskope,129
+New Relic,greenhouse,newrelic,34
+NICE,greenhouse,nice,149
+Nucleus Software,greenhouse,nucleus,28
+Nurix AI,greenhouse,nurix,14
+Observe.AI,greenhouse,observeai,6
+Okta,greenhouse,okta,307
+OpenFX,greenhouse,openfx,33
+Optiver,greenhouse,optiver,0
+Ownwell,greenhouse,ownwell,22
+PagerDuty,greenhouse,pagerduty,47
+Payoneer,greenhouse,payoneer,104
+Pine Labs,greenhouse,pine,2
+Ping Identity,greenhouse,pingidentity,59
+PingCAP,greenhouse,pingcap,17
+Platform Science,greenhouse,platformscience,15
+Porter,greenhouse,porter,11
+project44,greenhouse,project44,7
+Pure Storage,greenhouse,purestorage,453
+Qualtrics,greenhouse,qualtrics,208
+Razorpay,greenhouse,razorpaysoftwareprivatelimited,18
+Redpin,greenhouse,currenciesdirect,4
+Remote,greenhouse,remote,2
+Robinhood,greenhouse,robinhood,218
+Rocket.Chat,greenhouse,rocketchat,0
+Rubrik,greenhouse,rubrik,234
+Sahaj Software,greenhouse,sahajsoftware,17
+Sauce Labs,greenhouse,saucelabs,12
+Scale,greenhouse,scaleai,151
+Scale AI,greenhouse,scaleai,151
+Showpad,greenhouse,showpad,24
+Sigmoid,greenhouse,sigmoid,46
+SingleStore,greenhouse,singlestore,34
+Slice,greenhouse,slice,5
+Smartsheet,greenhouse,smartsheet,78
+Snorkel AI,greenhouse,snorkelai,41
+SonicWall,greenhouse,sonicwall,42
+Speechify,greenhouse,speechify,246
+Squarepoint,greenhouse,squarepointcapital,84
+STAGE,greenhouse,stage,125
+Starburst,greenhouse,starburst,27
+Stripe,greenhouse,stripe,720
+Sumo Logic,greenhouse,sumologic,27
+Talkdesk,greenhouse,talkdesk2,41
+Tazapay,greenhouse,tazapay,2
+TCS,greenhouse,tcs,95
+Thunes,greenhouse,thunes,40
+Toast,greenhouse,toast,289
+Together AI,greenhouse,togetherai,84
+Tower Research Capital,greenhouse,towerresearchcapital,87
+Truecaller,greenhouse,truecaller,38
+TrueFoundry,greenhouse,truefoundry,15
+Turing,greenhouse,turing,30
+Twilio,greenhouse,twilio,111
+Typeface,greenhouse,typeface,16
+Unilever,greenhouse,unilever,0
+Vercel,greenhouse,vercel,81
+VerSe Innovation,greenhouse,verse,6
+Wikimedia,greenhouse,wikimedia,17
+Workato,greenhouse,workato,37
+WorldQuant,greenhouse,worldquant,79
+WPP,greenhouse,wpp,194
+Xendit,greenhouse,xendit,17
+Yugabyte,greenhouse,yugabyte,21
+Zenoti,greenhouse,zenoti,57
+Zenoti Inc,greenhouse,zenoti,57
+Zeta Global,greenhouse,zetaglobal,92
+Zinier,greenhouse,zinier,20
+Zinnia,greenhouse,zinnia,18
+Zolo,greenhouse,zolo,1
+Zscaler,greenhouse,zscaler,309
+Zuora,greenhouse,zuora,42
+100ms,lever,100ms,11
+Acceldata,lever,acceldata,40
+Aera Technology,lever,aeratechnology,18
+AHEAD,lever,thinkahead,107
+Allata,lever,Allata,14
+Arcadia,lever,arcadia,10
+ASAPP,lever,asapp-2,13
+Auxia,lever,auxia,9
+Bounteous,lever,bounteous,34
+BrightEdge,lever,brightedge,16
+Brillio,lever,brillio-2,187
+Cambium Networks,lever,cambiumnetworks,3
+Cin7,lever,cin7,13
+Clarify Health,lever,clarifyhealth,2
+CLO Virtual Fashion,lever,clovirtualfashion,26
+Coupa,lever,coupa,39
+CRED,lever,cred,12
+CSC Generation,lever,cscgeneration-2,300
+Cyderes,lever,cyderes,15
+Distro,lever,distro,175
+Dozee,lever,dozee,39
+Egen,lever,egen,23
+Endpoint Clinical,lever,endpointclinical,18
+Entrata,lever,entrata,33
+Eternal,lever,eternal,4
+Everbridge,lever,everbridge,25
+Extreme Networks,lever,extremenetworks,68
+Fampay,lever,fampay,9
+Fi Money,lever,fi,4
+Fly.io,lever,fly,1
+Foxit Software,lever,foxitsoftware,6
+Freshworks Inc,lever,freshworks,0
+Greenlight,lever,greenlight,9
+Gushwork,lever,gushwork,10
+Hevo Data,lever,hevodata,39
+Highspot,lever,highspot,0
+ION Group,lever,ion,106
+JobTwine,lever,jobtwine,2
+JumpCloud,lever,jumpcloud,20
+Kobie,lever,kobie,28
+KPMG,lever,kpmg,0
+Lalamove,lever,lalamove,152
+Level AI,lever,levelai,19
+LinkedIn,lever,linkedin,23
+LinkedIn India,lever,linkedin,23
+Mactores,lever,mactores,27
+Matillion,lever,matillion,10
+Meesho,lever,meesho,61
+Megaport,lever,megaport,59
+MindTickle,lever,mindtickle,16
+Mindtickle Inc,lever,mindtickle,16
+Model N,lever,modeln,11
+MoonPay,lever,moonpay,21
+Netomi,lever,netomi,19
+Neuron7,lever,neuron7,17
+Ninja Van,lever,ninjavan,121
+Nium,lever,nium,40
+Omnidian,lever,omnidian,14
+Onit,lever,onit,13
+Outreach,lever,outreach,14
+Parallel Wireless,lever,parallelwireless,54
+Paytm,lever,paytm,187
+Paytm Labs,lever,paytm,187
+Paytm Payments Services,lever,paytmpayments,300
+PDI Technologies,lever,pditechnologies,24
+Perforce,lever,perforce,14
+Pocket FM,lever,pocketfm,9
+Portcast,lever,portcast,4
+Ribbon Communications,lever,ribbon,3
+Safe Security,lever,safe,16
+Saviynt,lever,saviynt,59
+Simfluent,lever,Simfluent,12
+Smarsh,lever,smarsh,13
+Sonatype,lever,sonatype,16
+Tala,lever,tala,8
+Tandems,lever,tandems,3
+Toptal,lever,toptal,10
+TTEC Digital,lever,ttecdigital,51
+Turvo,lever,turvo,5
+ValGenesis,lever,valgenesis,11
+Veeva Systems,lever,veeva,300
+Vendavo,lever,vendavo,8
+Vogo,lever,vogo,4
+Wayground,lever,Wayground,9
+Weekday,lever,weekdayworks,60
+Welocalize,lever,weloglobal,300
+Wing,lever,getwingapp,300
+Zeta,lever,zeta,31
+Zilliz,lever,zilliz,14
+Zimperium,lever,zimperium,21
+Abhibus,smartrecruiters,Abhibus,4
+Accion Labs,smartrecruiters,accionlabs,146
+Acumatica,smartrecruiters,Acumatica,22
+Azilen,smartrecruiters,Azilen,1
+BeyondTrust,smartrecruiters,Beyondtrust,2
+BigBinary,smartrecruiters,Bigbinary,2
+BlueStone,smartrecruiters,Bluestone,147
+Bosch,smartrecruiters,BoschGroup,3879
+Canva,smartrecruiters,canva,30
+Captain Fresh,smartrecruiters,captainfresh,4
+Cars24,smartrecruiters,cars24,1
+Continental,smartrecruiters,Continental,532
+Crediwatch,smartrecruiters,Crediwatch,1
+Custom Soft,smartrecruiters,Custom-Soft,10
+Delivery Hero,smartrecruiters,DeliveryHero,787
+Endava,smartrecruiters,endava,171
+Eurofins,smartrecruiters,Eurofins,2631
+Facets.cloud,smartrecruiters,facets,1
+Freshworks,smartrecruiters,freshworks,116
+Glider AI,smartrecruiters,GliderAi,8
+Gong,smartrecruiters,gong,7
+Grab,smartrecruiters,Grab,404
+Grip Invest,smartrecruiters,gripinvest,1
+Harbinger Group,smartrecruiters,HarbingerGroup,1
+Increasingly,smartrecruiters,increasingly,9
+Infobeans,smartrecruiters,Infobeans,6
+Instahyre,smartrecruiters,instahyre,3
+ixigo,smartrecruiters,ixigo,10
+Kore.ai,smartrecruiters,koreai,1
+KredX,smartrecruiters,Kredx,8
+Lendingkart,smartrecruiters,lendingkart,1
+LogiNext,smartrecruiters,loginext,1
+Lokal,smartrecruiters,Lokal,10
+Loop Health,smartrecruiters,loophealth,1
+Mattel,smartrecruiters,MattelInc,143
+Media.net,smartrecruiters,medianet,1
+Newton School,smartrecruiters,newtonschool,1
+NielsenIQ,smartrecruiters,Nielseniq,433
+NoBroker,smartrecruiters,nobroker,1
+Oteemo,smartrecruiters,OteemoInc,11
+QAD,smartrecruiters,QADInc,73
+Rebel Foods,smartrecruiters,rebelfoods,1
+Renesas Electronics,smartrecruiters,RenesasElectronics,579
+Securiti,smartrecruiters,securiti,1
+ServiceNow,smartrecruiters,Servicenow,1
+Sezzle,smartrecruiters,Sezzle,1
+Shippeo,smartrecruiters,Shippeo,5
+Shipsy,smartrecruiters,shipsy,4
+Sixt,smartrecruiters,Sixt,672
+SolarWinds,smartrecruiters,Solarwinds,1
+Statiq,smartrecruiters,Statiq,1
+Sutherland,smartrecruiters,Sutherland,476
+Swiggy,smartrecruiters,Swiggy,120
+Synechron,smartrecruiters,Synechron,3
+TransPerfect,smartrecruiters,transperfect,18
+Turtlemint,smartrecruiters,turtlemint,1
+Unacademy,smartrecruiters,unacademy,3
+Upstox,smartrecruiters,upstox,1
+ValueLabs,smartrecruiters,Valuelabs,1
+Vegrow,smartrecruiters,Vegrow,7
+Vernacular.ai,smartrecruiters,VernacularAi,2
+Whatfix,smartrecruiters,whatfix,1
+Wise,smartrecruiters,wise,261
+Blinkit,workable,blinkit,0
+Flipkart,workable,flipkart,0
+Myntra,workable,myntra,0
+Ola,workable,olacabs,0
+PhonePe,workable,phonepe,0
+Zepto,workable,zepto,0
+Zomato,workable,zomato,0
+Adobe,workday,adobe.wd5.myworkdayjobs.com|adobe|external_experienced,289
+Broadcom,workday,broadcom.wd1.myworkdayjobs.com|broadcom|External_Career,533
+HP,workday,hp.wd5.myworkdayjobs.com|hp|ExternalCareerSite,831
+HPE,workday,hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe,1681
+Intel,workday,intel.wd1.myworkdayjobs.com|intel|External,798
+KLA,workday,kla.wd1.myworkdayjobs.com|kla|Search,1227
+LSEG,workday,lseg.wd3.myworkdayjobs.com|lseg|Careers,596
+NVIDIA,workday,nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite,2000
+Qualcomm,workday,qualcomm.wd12.myworkdayjobs.com|qualcomm|External,0
+Salesforce,workday,salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site,1122
+Shell,workday,shell.wd3.myworkdayjobs.com|shell|ShellCareers,98
+Target,workday,target.wd5.myworkdayjobs.com|target|targetcareers,2000
+Wells Fargo,workday,wd1.myworkdaysite.com|wf|WellsFargoJobs,1206

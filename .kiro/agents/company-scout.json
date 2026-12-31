@@ -1,0 +1,48 @@
+{
+    "name":  "company-scout",
+    "description":  "Adds more companies by discovering their public ATS job boards.",
+    "prompt":  "file://../../agents/company-scout.md",
+    "tools":  [
+                  "read",
+                  "write",
+                  "shell",
+                  "web"
+              ],
+    "permissions":  {
+                        "rules":  [
+                                      {
+                                          "capability":  "fs_read",
+                                          "effect":  "allow"
+                                      },
+                                      {
+                                          "match":  [
+                                                        "data/**",
+                                                        "scraper/**",
+                                                        "output/**"
+                                                    ],
+                                          "effect":  "allow",
+                                          "capability":  "fs_write"
+                                      },
+                                      {
+                                          "match":  [
+                                                        "python -m scraper*",
+                                                        "python -c *",
+                                                        "python3 -m scraper*"
+                                                    ],
+                                          "effect":  "allow",
+                                          "capability":  "shell"
+                                      },
+                                      {
+                                          "capability":  "web_fetch",
+                                          "effect":  "allow"
+                                      },
+                                      {
+                                          "capability":  "web_search",
+                                          "effect":  "allow"
+                                      }
+                                  ]
+                    },
+    "resources":  [
+                      "file://AGENTS.md"
+                  ]
+}

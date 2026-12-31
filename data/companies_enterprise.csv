@@ -1,0 +1,70 @@
+name,ats,slug
+JPMorgan Chase,oracle_hcm,jpmc.fa.oraclecloud.com|CX_1001
+Oracle,oracle_hcm,eeho.fa.us2.oraclecloud.com|CX_45001
+Kotak Mahindra Bank,oracle_hcm,hcbt.fa.em2.oraclecloud.com|CX
+Texas Instruments,oracle_hcm,edbz.fa.us2.oraclecloud.com|CX
+Honeywell,oracle_hcm,ibqbjb.fa.ocs.oraclecloud.com|Honeywell
+American Express,oracle_hcm,egug.fa.us2.oraclecloud.com|CX_1
+Nokia,oracle_hcm,fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|CX_1
+Marriott International,oracle_hcm,ejwl.fa.us2.oraclecloud.com|CX
+Dell Technologies,oracle_hcm,enterpriseplatform.dell.com|careers
+DTCC,oracle_hcm,ebxr.fa.us2.oraclecloud.com|CX_1
+Standard Chartered,successfactors,jobs.standardchartered.com|en_GB
+Wipro,successfactors,careers.wipro.com
+HCLTech,successfactors,careers.hcltech.com||custCountryRegion
+EY,successfactors,careers.ey.com
+Colgate-Palmolive,successfactors,jobs.colgate.com
+Tata Motors,successfactors,careers.tatamotors.com
+ExxonMobil,successfactors,jobs.exxonmobil.com
+NTT DATA,successfactors,careers-inc.nttdata.com
+Nomura,successfactors,careers.nomura.com
+Swiss Re,successfactors,careers.swissre.com
+Tata Power,successfactors,careers.tatapower.com
+Schaeffler,successfactors,jobs.schaeffler.com
+NEC,successfactors,careers.nec.com
+TE Connectivity,successfactors,careers.te.com
+Hexagon,successfactors,careers.hexagon.com
+ABB,phenom,careers.abb/global/en
+Philips,phenom,careers.philips.com/global/en
+State Street,phenom,careers.statestreet.com/global/en
+Mastercard,phenom,careers.mastercard.com/us/en
+Fiserv,phenom,careers.fiserv.com/us/en
+Thermo Fisher Scientific,phenom,jobs.thermofisher.com/global/en
+Procter & Gamble,phenom,www.pgcareers.com/in/en
+GE Aerospace,phenom,careers.geaerospace.com/global/en
+GE HealthCare,phenom,careers.gehealthcare.com/global/en
+Roche,phenom,careers.roche.com/global/en
+Abbott,phenom,www.jobs.abbott/us/en
+FIS,phenom,careers.fisglobal.com/us/en
+Cigna,phenom,jobs.thecignagroup.com/us/en
+U.S. Bank,phenom,careers.usbank.com/global/en
+Trane Technologies,phenom,careers.tranetechnologies.com/global/en
+Kuehne+Nagel,phenom,jobs.kuehne-nagel.com/global/en
+Thales,phenom,careers.thalesgroup.com/global/en
+Danaher,phenom,jobs.danaher.com/global/en
+Disney,phenom,join.disneycareers.com/global/en
+Corning,phenom,careers.corning.com/us/en
+DuPont,phenom,careers.dupont.com/us/en
+Citi,radancy,jobs.citi.com
+Barclays,radancy,search.jobs.barclays
+Intuit,radancy,jobs.intuit.com
+UnitedHealth Group (Optum),radancy,careers.unitedhealthgroup.com
+AstraZeneca,radancy,careers.astrazeneca.com
+Synopsys,radancy,careers.synopsys.com
+AT&T,radancy,www.att.jobs
+Comcast,radancy,jobs.comcast.com
+Boeing,radancy,jobs.boeing.com
+Unilever,radancy,careers.unilever.com
+Sanofi,radancy,jobs.sanofi.com
+BlackRock,radancy,careers.blackrock.com
+NetApp,radancy,careers.netapp.com
+Chevron,radancy,careers.chevron.com
+BAT,radancy,careers.bat.com
+Ford,radancy,www.careers.ford.com
+Moody's,radancy,careers.moodys.com
+Amgen,radancy,careers.amgen.com
+3M,radancy,careers.3m.com
+Google,google,google
+Apple,apple,en-in|india-INDC
+Goldman Sachs,goldman,gs
+IBM,ibm,ibm

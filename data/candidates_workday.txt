@@ -1,0 +1,119 @@
+# Large companies on Workday. Format:  Name | host|tenant|site   (or  Name | tenant|site)
+# Find these on a company's careers page URL: https://<tenant>.wd<N>.myworkdayjobs.com/<site>
+# Discovery tries wd1/3/5/10/12/103 automatically when the host is wrong.
+NVIDIA | nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite
+Salesforce | salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site
+Adobe | adobe.wd5.myworkdayjobs.com|adobe|external_experienced
+Adobe University | adobe.wd5.myworkdayjobs.com|adobe|external_university
+Intel | intel.wd1.myworkdayjobs.com|intel|External
+Dell | dell.wd1.myworkdayjobs.com|dell|External
+Mastercard | mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers
+Walmart Global Tech | walmart.wd5.myworkdayjobs.com|walmart|WalmartExternal
+PayPal | paypal.wd1.myworkdayjobs.com|paypal|jobs
+Autodesk | autodesk.wd1.myworkdayjobs.com|autodesk|Ext
+HP | hp.wd5.myworkdayjobs.com|hp|ExternalCareerSite
+HPE | hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe
+Target | target.wd5.myworkdayjobs.com|target|targetcareers
+Workday Inc | workday.wd5.myworkdayjobs.com|workday|Workday
+Broadcom | broadcom.wd1.myworkdayjobs.com|broadcom|External_Career
+Qualcomm | qualcomm.wd5.myworkdayjobs.com|qualcomm|External
+Micron | micron.wd1.myworkdayjobs.com|micron|External
+Analog Devices | analogdevices.wd1.myworkdayjobs.com|analogdevices|External
+NXP | nxp.wd3.myworkdayjobs.com|nxp|careers
+Cadence | cadence.wd1.myworkdayjobs.com|cadence|External_Careers
+Synopsys | synopsys.wd1.myworkdayjobs.com|synopsys|SynopsysCareers
+Citi | citi.wd5.myworkdayjobs.com|citi|2
+Wells Fargo | wd1.myworkdaysite.com|wf|WellsFargoJobs
+BlackRock | blackrock.wd1.myworkdayjobs.com|blackrock|BlackRock_Professional
+State Street | statestreet.wd1.myworkdayjobs.com|statestreet|Global
+Fidelity Investments | fmr.wd1.myworkdayjobs.com|fmr|FidelityCareers
+Comcast | comcast.wd5.myworkdayjobs.com|comcast|Comcast_Careers
+Red Hat | redhat.wd5.myworkdayjobs.com|redhat|jobs
+KLA | kla.wd1.myworkdayjobs.com|kla|Search
+Motorola Solutions | motorolasolutions.wd5.myworkdayjobs.com|motorolasolutions|Careers
+Thomson Reuters | thomsonreuters.wd5.myworkdayjobs.com|thomsonreuters|External_Career_Site
+S&P Global | spgi.wd5.myworkdayjobs.com|spgi|SPGI_Careers
+LSEG | lseg.wd3.myworkdayjobs.com|lseg|Careers
+Philips | philips.wd3.myworkdayjobs.com|philips|jobs-and-careers
+GE HealthCare | gehc.wd5.myworkdayjobs.com|gehc|GEHC_ExternalSite
+McAfee | mcafee.wd1.myworkdayjobs.com|mcafee|External
+Gen Digital | gen.wd1.myworkdayjobs.com|gen|careers
+Ciena | ciena.wd5.myworkdayjobs.com|ciena|Careers
+F5 | ffive.wd5.myworkdayjobs.com|ffive|f5jobs
+NetApp | netapp.wd1.myworkdayjobs.com|netapp|NetAppCareers
+Equinix | equinix.wd1.myworkdayjobs.com|equinix|External
+Applied Materials | amat.wd1.myworkdayjobs.com|amat|External
+Marvell | marvell.wd1.myworkdayjobs.com|marvell|MarvellCareers
+Boeing | boeing.wd1.myworkdayjobs.com|boeing|EXTERNAL_CAREERS
+Caterpillar | cat.wd5.myworkdayjobs.com|cat|CaterpillarCareers
+John Deere | johndeere.wd5.myworkdayjobs.com|johndeere|Careers
+Warner Bros Discovery | warnerbros.wd5.myworkdayjobs.com|warnerbros|global
+Disney | disney.wd5.myworkdayjobs.com|disneycareer|disneycareer
+Nike | nike.wd1.myworkdayjobs.com|nike|nke
+Electronic Arts | ea.wd1.myworkdayjobs.com|ea|EA_External
+Shell | shell.wd3.myworkdayjobs.com|shell|ShellCareers
+Gartner | gartner.wd5.myworkdayjobs.com|gartner|EXT
+Zebra Technologies | zebra.wd1.myworkdayjobs.com|zebra|Zebra_Careers
+Western Digital | wdc.wd1.myworkdayjobs.com|wdc|WD_External
+Sandisk | sandisk.wd1.myworkdayjobs.com|sandisk|Careers
+AMD | amd.wd1.myworkdayjobs.com|amd|External
+Lam Research | lamresearch.wd1.myworkdayjobs.com|lamresearch|LAM
+Arm | arm.wd1.myworkdayjobs.com|arm|Careers
+Expedia Group | expedia.wd5.myworkdayjobs.com|expedia|search
+Chevron | chevron.wd5.myworkdayjobs.com|chevron|jobs
+Kenvue | kenvue.wd1.myworkdayjobs.com|kenvue|KenvueCareers
+Accenture Federal | accenture.wd103.myworkdayjobs.com|accenture|AccentureCareers
+Huntsman | huntsman.wd1.myworkdayjobs.com|huntsman|External
+Mondelez | mdlz.wd3.myworkdayjobs.com|mdlz|External
+Bristol Myers Squibb | bristolmyerssquibb.wd5.myworkdayjobs.com|bristolmyerssquibb|BMS
+Sony | sonyglobal.wd1.myworkdayjobs.com|sonyglobal|SonyGlobalCareers
+Visa Inc | visa.wd5.myworkdayjobs.com|visa|Visa
+Morgan Stanley | ms.wd5.myworkdayjobs.com|ms|External
+Goldman Sachs | goldmansachs.wd1.myworkdayjobs.com|goldmansachs|External
+Deutsche Bank | db.wd3.myworkdayjobs.com|db|DBWebsite
+Barclays | barclays.wd3.myworkdayjobs.com|barclays|External_Career_Site_Barclays
+Standard Chartered | scb.wd3.myworkdayjobs.com|scb|Careers
+HSBC | hsbc.wd3.myworkdayjobs.com|hsbc|external
+UBS | ubs.wd3.myworkdayjobs.com|ubs|UBS_Experienced_Professionals
+Nomura | nomura.wd3.myworkdayjobs.com|nomura|Nomura_Campus
+American Express | aexp.wd5.myworkdayjobs.com|aexp|AEXP
+Fiserv | fiserv.wd5.myworkdayjobs.com|fiserv|EXT
+FIS | fis.wd5.myworkdayjobs.com|fis|SearchJobs
+Broadridge | broadridge.wd5.myworkdayjobs.com|broadridge|Careers
+Moody's | moodys.wd5.myworkdayjobs.com|moodys|External
+Nasdaq | nasdaq.wd1.myworkdayjobs.com|nasdaq|Global_External_Site
+Bank of New York | bnymellon.wd5.myworkdayjobs.com|bnymellon|BNY_Careers
+Ericsson | ericsson.wd3.myworkdayjobs.com|ericsson|External
+Nokia | nokia.wd3.myworkdayjobs.com|nokia|Nokia_Careers
+Cisco | cisco.wd5.myworkdayjobs.com|cisco|Cisco_Careers
+Juniper Networks | juniper.wd1.myworkdayjobs.com|juniper|JuniperCareers
+VMware | vmware.wd1.myworkdayjobs.com|vmware|VMware
+Lowe's | lowes.wd5.myworkdayjobs.com|lowes|LWS_External_CS
+Tesco | tesco.wd3.myworkdayjobs.com|tesco|External
+Kroger | kroger.wd5.myworkdayjobs.com|kroger|External
+Honeywell | honeywell.wd5.myworkdayjobs.com|honeywell|Honeywell
+Siemens Healthineers | healthineers.wd3.myworkdayjobs.com|healthineers|Healthineers
+Hitachi | hitachi.wd1.myworkdayjobs.com|hitachi|hitachi
+Rakuten | rakuten.wd1.myworkdayjobs.com|rakuten|RakutenCareers
+Chegg | chegg.wd1.myworkdayjobs.com|chegg|CheggCareers
+Pfizer | pfizer.wd1.myworkdayjobs.com|pfizer|PfizerCareers
+Optum | uhg.wd1.myworkdayjobs.com|uhg|External
+Elevance Health | elevancehealth.wd1.myworkdayjobs.com|elevancehealth|ANT
+Cognizant | cognizant.wd1.myworkdayjobs.com|cognizant|Cognizant_Careers
+Capgemini | capgemini.wd3.myworkdayjobs.com|capgemini|Capgemini_Careers
+Genpact | genpact.wd1.myworkdayjobs.com|genpact|Genpact_Careers
+EXL | exlservice.wd1.myworkdayjobs.com|exlservice|EXL
+ZS Associates | zs.wd1.myworkdayjobs.com|zs|ZS
+Amgen | amgen.wd1.myworkdayjobs.com|amgen|Careers
+Novartis | novartis.wd3.myworkdayjobs.com|novartis|Novartis_Careers
+AstraZeneca | astrazeneca.wd3.myworkdayjobs.com|astrazeneca|Careers
+Mercedes-Benz | mercedes-benz.wd3.myworkdayjobs.com|mercedes-benz|MBRDI
+Volvo Group | volvogroup.wd3.myworkdayjobs.com|volvogroup|VolvoGroupCareers
+Maersk | maersk.wd3.myworkdayjobs.com|maersk|Maersk_Careers
+DHL | dhl.wd3.myworkdayjobs.com|dhl|DHL
+FedEx | fedex.wd1.myworkdayjobs.com|fedex|FXE-IN_External_Career_Site
+Kimberly-Clark | kimberlyclark.wd1.myworkdayjobs.com|kimberlyclark|GLOBAL
+Unilever | unilever.wd3.myworkdayjobs.com|unilever|Unilever_Experienced_Professionals
+PepsiCo | pepsico.wd1.myworkdayjobs.com|pepsico|PepsiCoExternal
+AB InBev | abinbev.wd3.myworkdayjobs.com|abinbev|ABI
+Diageo | diageo.wd3.myworkdayjobs.com|diageo|Diageo_Careers

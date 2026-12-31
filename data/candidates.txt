@@ -1,0 +1,1474 @@
+# Candidate companies. `python -m scraper discover` probes Greenhouse, Lever,
+# Ashby, Workable, Recruitee and SmartRecruiters for each one and saves the
+# boards it finds to data/companies.csv. Add names freely; wrong guesses are
+# simply recorded in data/not_found.txt.
+# Format:  Company Name            (slug guessed from name)
+#          Company Name | slug1, slug2   (explicit slugs to try first)
+
+# ---------------- Indian product companies / unicorns / startups
+Razorpay | razorpaysoftwareprivatelimited, razorpay
+PhonePe | PHONEPELIMITED, phonepe
+Groww | groww, groww1
+CRED | cred
+Meesho | meesho
+Zepto | zeptonow, zepto
+Swiggy
+Zomato
+Eternal
+Blinkit
+Flipkart
+Myntra
+Paytm | paytm
+Ola | olacabs, ola
+Ola Electric | olaelectric
+Krutrim | krutrim, olakrutrim
+Rapido | rapido, rapidobikes
+Urban Company | urbancompany, urbanclap
+Nykaa | nykaa
+Lenskart | lenskart
+boAt | boat-lifestyle
+Mamaearth | honasa
+Licious | licious
+Dunzo | dunzo
+Swiggy Instamart
+BigBasket
+Udaan | udaan
+Zetwerk | zetwerk
+Ofbusiness | ofbusiness
+Infra.Market | inframarket
+Moglix | moglix
+Delhivery | delhivery
+Shiprocket | shiprocket
+Ecom Express
+Porter | porter, theporter
+Rivigo
+BlackBuck | blackbuck
+Cars24 | cars24
+Spinny | spinny
+CarDekho | cardekho, girnarsoft
+Droom
+OYO | oyo, oyorooms
+MakeMyTrip | makemytrip
+ixigo | ixigo, le-travenues
+EaseMyTrip
+Cleartrip | cleartrip
+Practo | practo
+PharmEasy | pharmeasy
+1mg | tata1mg
+Innovaccer | innovaccer
+HealthifyMe | healthifyme
+Cult.fit | curefit, cultfit
+Pristyn Care | pristyncare
+MediBuddy | medibuddy
+Qure.ai | qureai, qure
+Niramai
+Byju's | byjus
+Unacademy | unacademy
+upGrad | upgrad
+Vedantu | vedantu
+PhysicsWallah | physicswallah, pw
+Eruditus | eruditus
+Simplilearn | simplilearn
+Scaler | scaler, interviewbit
+Masai School | masaischool
+Classplus | classplus
+LEAD School | leadschool
+Testbook | testbook
+Toppr
+Doubtnut | doubtnut
+Seekho
+Zerodha
+Upstox | upstox
+Angel One | angelone, angelbroking
+Dhan | dhan, raise
+INDmoney | indmoney, finbox
+Jupiter | jupiter, jupitermoney
+Fi Money | epifi, fi
+Slice | sliceit, slice
+Uni Cards | unicards, uni
+OneCard | onecard, fplabs
+KreditBee | kreditbee
+Navi | navi, navitechnologies
+MobiKwik | mobikwik
+BharatPe | bharatpe
+Pine Labs | pinelabs
+Juspay | juspay
+Cashfree | cashfree, cashfreepayments
+PayU | payu, payuindia
+Open Financial | open, bankopen
+M2P Fintech | m2p, m2pfintech
+Zeta | zeta, zetasuite
+Perfios | perfios
+Signzy | signzy
+IDfy | idfy
+HyperVerge | hyperverge
+Setu | setu
+Decentro | decentro
+Lendingkart | lendingkart
+Capital Float | capitalfloat, axio
+Smallcase | smallcase
+Groww Invest
+Acko | acko
+Digit Insurance | godigit
+PolicyBazaar | policybazaar, pbfintech
+InsuranceDekho | insurancedekho
+Turtlemint | turtlemint
+Plum | plum, plumhq
+Onsurity | onsurity
+CoinDCX | coindcx
+CoinSwitch | coinswitch
+WazirX | wazirx
+Polygon | polygon, polygontechnology
+Dream11 | dreamsports, dream11
+Dream Sports | dreamsports
+MPL | mpl, mobilepremierleague
+Games24x7 | games24x7
+WinZO | winzo
+Nazara
+ShareChat | sharechat, mohalla
+Moj
+Dailyhunt | dailyhunt, verse, versemedia
+InMobi | inmobi
+Glance | glance
+Pocket FM | pocketfm
+Kuku FM | kukufm
+Pratilipi | pratilipi
+JioCinema
+Hotstar | hotstar, disneyhotstar
+Zee5
+Airtel Digital
+Jio Platforms
+Freshworks | freshworks, Freshworks
+Zoho
+Postman | postman, postmanlabs
+BrowserStack | browserstack
+Chargebee | chargebee
+Druva | druva
+Icertis | icertis
+HighRadius | highradius
+Darwinbox | darwinbox
+LeadSquared | leadsquared
+Whatfix | whatfix
+MoEngage | moengage
+CleverTap | clevertap
+WebEngage | webengage
+Netcore Cloud | netcore, netcorecloud
+Hevo Data | hevodata, hevo
+Atlan | atlan
+Sprinklr | sprinklr
+Gupshup | gupshup
+Yellow.ai | yellowai, yellow
+Haptik | haptik
+Observe.AI | observeai, observe
+Uniphore | uniphore
+Exotel | exotel
+Ozonetel
+Kaleyra | kaleyra
+MindTickle | mindtickle
+Capillary Technologies | capillary, capillarytech
+Zenoti | zenoti
+Mswipe
+Wingify | wingify, vwo
+Hasura | hasura
+Appsmith | appsmith
+ToolJet | tooljet
+Chatwoot | chatwoot
+Hoppscotch | hoppscotch
+Frappe | frappe
+SigNoz | signoz
+Middleware | middleware
+Supertokens | supertokens
+Rocket.Chat
+Fyle | fyle
+Zluri | zluri
+Spendflo | spendflo
+Rocketlane | rocketlane
+Everstage | everstage
+SpotDraft | spotdraft
+Sprinto | sprinto
+Scrut Automation | scrut, scrutautomation
+CloudSEK | cloudsek
+Securden
+Fareye | fareye
+Locus | locus, locusdotsh
+Shipsy | shipsy
+LogiNext | loginext
+Increff | increff
+Unicommerce | unicommerce
+GreyOrange | greyorange
+Ather Energy | atherenergy, ather
+Euler Motors
+Log9 Materials
+Skyroot Aerospace | skyroot
+Agnikul
+Pixxel | pixxel
+Ideaforge
+Tata 1mg
+Tata Digital | tatadigital
+Tata Neu
+Jar | jar, jarapp, changejar
+Khatabook | khatabook
+OkCredit | okcredit
+Vyapar | vyapar
+Instamojo | instamojo
+DotPe | dotpe
+Petpooja | petpooja
+Rebel Foods | rebelfoods
+Swiggy Genie
+Apna | apna, apnatime
+WorkIndia | workindia
+Naukri
+Info Edge | infoedge
+Unstop | unstop, dare2compete
+Internshala | internshala
+Instahyre | instahyre
+Cutshort | cutshort
+Hirect
+Wellfound
+Uplers | uplers
+Turing | turing
+Deel | deel
+Remote | remote, remotecom
+Toptal | toptal
+Crossover | crossover
+Andela | andela
+Mercor | mercor
+Micro1 | micro1
+Outlier
+Scale AI | scaleai
+Invisible Technologies | invisibletech, invisible
+Sarvam AI | sarvam
+Krutrim AI | krutrim
+CoRover | corover
+Gnani.ai | gnani
+Rephrase.ai
+Wadhwani AI | wadhwaniai
+Mad Street Den | madstreetden, vue
+Vue.ai | vue
+Fractal Analytics | fractal, fractalanalytics
+Tiger Analytics | tigeranalytics
+Mu Sigma | musigma
+LatentView | latentview
+Sigmoid | sigmoid
+Tredence | tredence
+Quantiphi | quantiphi
+Affine | affine
+Gramener | gramener
+Absolutdata
+TheMathCompany | themathcompany, mathco
+Course5 Intelligence | course5i
+Ganit
+Saarthi.ai
+Arya.ai | arya
+Simplismart | simplismart
+TrueFoundry | truefoundry
+Composio | composio
+Giskard
+Ema | ema, emaunlimited
+Lyzr | lyzr
+Nurix AI | nurix
+Bolna | bolna
+Smallest.ai | smallest
+Rocket | rocket, rocketnew
+Emergent | emergent, emergentlabs
+Dhiwise | dhiwise
+Superjoin | superjoin
+Lio
+Floworks | floworks
+CodeRabbit | coderabbit
+Unify | unify
+Neysa | neysa
+E2E Networks
+Yotta
+Ola Krutrim
+Sprinklr AI
+Kore.ai | koreai, kore
+Avaamo | avaamo
+Active.ai
+Senseforth
+Mihup | mihup
+Reverie
+Vernacular.ai | skit, skitai
+Skit.ai | skit
+Spyne | spyne
+Pepper Content | peppercontent
+Writesonic | writesonic
+Rytr
+Typeface | typeface
+Mindgrove
+Ultrahuman | ultrahuman
+Zupee | zupee
+Eloelo | eloelo
+STAGE | stage
+Chingari
+Kutumb | kutumb
+Josh Talks
+Leap Scholar | leapscholar, leap
+Cuemath | cuemath
+Teachmint | teachmint
+Leverage Edu | leverageedu
+Interview Kickstart | interviewkickstart
+AlgoUniversity | algouniversity
+Newton School | newtonschool
+Coding Ninjas | codingninjas
+GeeksforGeeks
+HackerEarth | hackerearth
+HackerRank | hackerrank
+Mettl
+iMocha | imocha
+Hirequotient
+Exponent
+Rippling | rippling
+Glean | gleanwork, glean
+Atlassian | atlassian
+Intuit
+Uber
+Grab
+Gojek | gojek, gotogroup
+Agoda | agoda
+Booking.com
+Expedia
+Airbnb | airbnb
+Stripe | stripe
+Coinbase | coinbase
+Robinhood | robinhood
+Databricks | databricks
+Snowflake | snowflake
+Confluent | confluent
+MongoDB | mongodb
+Elastic | elastic
+GitLab | gitlab
+GitHub
+HashiCorp | hashicorp
+Okta | okta
+Twilio | twilio
+Cloudflare | cloudflare
+Datadog | datadog
+New Relic | newrelic
+Dynatrace
+Splunk
+Sumo Logic | sumologic
+PagerDuty | pagerduty
+Harness | harness, harnessinc
+LambdaTest | lambdatest
+Sauce Labs | saucelabs
+ThoughtSpot | thoughtspot
+Fivetran | fivetran
+dbt Labs | dbtlabsinc, dbtlabs
+Celonis | celonis
+UiPath | uipath
+Automation Anywhere | automationanywhere
+Zendesk | zendesk
+HubSpot | hubspot, hubspotjobs
+Braze | braze
+Amplitude | amplitude
+Mixpanel | mixpanel
+Segment
+Plaid | plaid
+Chime | chime
+Affirm | affirm
+Brex | brex
+Ramp | ramp
+Mercury | mercury
+Wise | wise, transferwise
+Revolut
+Checkout.com | checkoutcom
+Adyen | adyen
+Klarna
+Toast | toast
+Smartsheet | smartsheet
+Asana | asana
+Notion | notion
+Figma | figma
+Canva | canva
+Miro | miro
+Airtable | airtable
+Zapier | zapier
+Automattic
+Canonical | canonical
+Mozilla | mozilla
+Wikimedia | wikimedia
+Red Hat
+Docker | docker
+Grafana Labs | grafanalabs
+Sourcegraph | sourcegraph
+PostHog | posthog
+Supabase | supabase
+Vercel | vercel
+Netlify | netlify
+Render | render
+Fly.io | flyio
+Railway | railway
+Temporal | temporal, temporaltechnologies
+Redis | redis
+Couchbase | couchbase
+Cockroach Labs | cockroachlabs
+Yugabyte | yugabyte
+PingCAP | pingcap
+SingleStore | singlestore
+ClickHouse | clickhouse
+Starburst | starburst
+Dremio | dremio
+Pinecone | pinecone
+Weaviate | weaviate
+Qdrant | qdrant
+Zilliz | zilliz
+Chroma | chroma
+LangChain | langchain
+LlamaIndex | llamaindex
+Hugging Face | huggingface
+Cohere | cohere
+Mistral AI | mistral
+Anthropic | anthropic
+OpenAI | openai
+Perplexity | perplexity, perplexityai
+Character.AI | characterai, character
+Runway | runwayml, runway
+ElevenLabs | elevenlabs
+Synthesia | synthesia
+Jasper | jasper
+Writer | writer
+Glean Technologies
+Harvey | harvey
+Sierra | sierra
+Decagon | decagon
+Cresta | cresta
+Moveworks | moveworks
+Observe Inc
+Fireworks AI | fireworksai
+Together AI | togetherai
+Anyscale | anyscale
+Modal | modal
+Replicate | replicate
+Baseten | baseten
+Weights & Biases | wandb
+Scale | scaleai
+Snorkel AI | snorkelai
+Labelbox | labelbox
+Dataiku | dataiku
+DataRobot | datarobot
+H2O.ai | h2oai
+Domino Data Lab | dominodatalab
+Alation | alation
+Collibra | collibra
+Informatica
+Talend
+Qlik
+Tableau
+MicroStrategy
+Freshdesk
+Postman Labs
+Hex | hex
+Retool | retool
+Linear | linear
+Loom | loom
+Calendly | calendly
+Gong | gong
+Outreach | outreach
+Clari | clari
+Highspot | highspot
+Seismic | seismic
+Gainsight | gainsight
+Freshservice
+Zuora | zuora
+Coupa | coupa
+Workday Inc
+ServiceNow
+Salesforce
+Adobe
+Intuit Inc
+PayPal
+Visa | Visa
+Mastercard
+American Express
+Goldman Sachs
+Morgan Stanley
+JPMorgan
+Deutsche Bank
+Barclays
+Wells Fargo
+Citi
+HSBC
+Standard Chartered
+UBS
+Nomura
+BNY Mellon
+State Street
+Fidelity
+Vanguard
+BlackRock
+D. E. Shaw
+Tower Research Capital | towerresearchcapital
+Graviton Research Capital | graviton
+Quadeye | quadeye
+AlphaGrep | alphagrep
+Optiver | optiver
+IMC Trading | imc
+Jane Street | janestreet
+Citadel
+Hudson River Trading | hudsonrivertrading, wehrtyou
+Jump Trading | jumptrading
+DRW | drweng
+Squarepoint | squarepointcapital
+WorldQuant | worldquant
+Two Sigma | twosigma
+Arcesium | arcesium
+Addepar | addepar
+Clearwater Analytics | clearwateranalytics
+FactSet
+MSCI
+S&P Global
+Moody's
+Bloomberg
+Thomson Reuters
+LSEG
+Nasdaq
+NSE
+Broadridge
+SS&C
+Fiserv
+FIS
+Jack Henry
+Temenos
+Finastra
+Nium | nium
+Airwallex | airwallex
+Rapyd | rapyd
+Thunes
+Payoneer | payoneer
+Paddle | paddle
+Chargepoint
+Gojek Tech
+Swiggy Tech
+Sea Limited
+Shopee
+Lazada
+Tokopedia
+Carousell | carousell
+PropertyGuru | propertyguru
+Zalora
+Traveloka
+Xendit | xendit
+Ninja Van | ninjavan
+Lalamove | lalamove
+Deliveroo | deliveroo
+Delivery Hero
+Talabat
+Careem | careem
+Noon
+Swvl
+Freshtohome | freshtohome
+Country Delight | countrydelight
+Milkbasket
+Otipy
+DealShare | dealshare
+CityMall | citymall
+Apna Mart
+Snitch
+Bewakoof
+The Souled Store
+Purplle | purplle
+SUGAR Cosmetics
+Pilgrim
+Bombay Shaving Company
+Wakefit | wakefit
+Pepperfry
+Livspace | livspace
+HomeLane | homelane
+NoBroker | nobroker
+Housing.com
+Square Yards
+MagicBricks
+NestAway
+Stanza Living | stanzaliving
+Zolo
+Zostel
+Treebo | treebo
+FabHotels
+Yatra
+Goibibo
+RedBus
+Abhibus
+Zoomcar | zoomcar
+Bounce | bounce
+Yulu | yulu
+Vogo
+Chalo | chalo
+Shuttl
+Cityflo
+Park+ | parkplus
+Spinny Tech
+Acko Tech
+CarTrade
+Bajaj Finserv
+Tata Capital
+Kotak
+HDFC Bank
+ICICI Bank
+Axis Bank
+Paisabazaar
+Groww Tech
+Fampay | fampay
+Junio
+Akudo
+Muvin
+Freo | freo, moneytap
+Fibe | fibe, earlysalary
+Stashfin | stashfin
+Moneyview | moneyview, whizdm
+Lendbox
+Faircent
+Rupeek | rupeek
+Indifi | indifi
+FlexiLoans
+Kissht | kissht
+ZestMoney
+Simpl | simpl, getsimpl
+LazyPay
+Snapmint | snapmint
+Uni
+Kredivo
+Neokred
+Razorpay X
+Paytm Money
+Sensibull
+Streak
+Tickertape
+Kuvera
+Scripbox | scripbox
+Wint Wealth | wintwealth
+Stable Money | stablemoney
+Jiraaf
+Grip Invest | gripinvest
+Vested | vested, vestedfinance
+Appreciate
+Dezerv | dezerv
+Centricity Wealth
+InCred | incred
+Neo Wealth
+Waterfield
+Avendus
+Spark Capital
+Credgenics | credgenics
+Mintifi | mintifi
+Vayana | vayana
+Riskcovry | riskcovry
+Ditto Insurance | ditto, joinditto
+Even Healthcare | even, evenhealthcare
+Loop Health | loophealth, loop
+Pazcare | pazcare
+Eka Care | ekacare
+Mfine | mfine
+Tata Health
+Redcliffe Labs | redcliffelabs
+Healthians | healthians
+Orange Health | orangehealth
+Truemeds | truemeds
+Zeno Health
+Dozee | dozee
+Sugar.fit | sugarfit
+Fitterfly | fitterfly
+Wysa | wysa
+Amaha
+InnerHour
+Tata Elxsi
+Persistent Systems | persistent
+Thoughtworks | thoughtworks
+Publicis Sapient | publicissapient
+Nagarro | nagarro
+EPAM | epam
+GlobalLogic | globallogic
+Globant | globant
+Endava | endava
+Grid Dynamics | griddynamics
+SoftServe | softserve
+Ciklum
+Luxoft
+Virtusa
+Mphasis
+Hexaware
+LTIMindtree
+Coforge
+Zensar
+Birlasoft
+Cyient
+KPIT
+Sasken
+Happiest Minds
+Mindfire Solutions
+Tech Mahindra
+Wipro
+Infosys
+TCS
+HCLTech
+Accenture
+Cognizant
+Capgemini
+Deloitte
+EY
+KPMG
+PwC
+IBM
+Oracle
+SAP
+Microsoft
+Google
+Meta
+Apple
+Netflix
+LinkedIn
+Nvidia
+Intel
+AMD
+Qualcomm
+Samsung R&D
+Sony
+Philips
+Siemens
+Bosch | BoschGroup
+Continental
+ZF
+Mercedes-Benz R&D
+Volvo
+Shell
+BP
+Walmart Global Tech
+Target
+Tesco
+Lowe's
+Home Depot
+Best Buy
+Kroger
+Ikea
+H&M
+Nike
+Adidas
+Unilever
+P&G
+Nestle
+Pepsico
+Coca-Cola
+AB InBev
+Diageo
+Maersk
+DHL
+FedEx
+UPS
+Ericsson
+Nokia
+Cisco
+Juniper
+Arista
+VMware
+Broadcom
+Dell
+HP
+HPE
+Lenovo
+NetApp
+Pure Storage
+Nutanix
+Commvault
+Veeam
+Rubrik | rubrik
+Cohesity | cohesity
+Zscaler | zscaler
+Palo Alto Networks
+CrowdStrike | crowdstrike
+SentinelOne | sentinelone
+Fortinet
+Check Point
+Akamai
+Fastly | fastly
+Netskope | netskope
+Illumio | illumio
+Tenable | tenable
+Qualys
+Rapid7 | rapid7
+Securonix | securonix
+Sophos
+Gen Digital
+McAfee
+Trellix
+Druva Inc
+Freshworks Inc
+Chargebee Inc
+Postman Inc
+Hasura Inc
+Zeta Global
+Juspay Technologies
+Instabase | instabase
+Eightfold AI | eightfold, eightfoldai
+Uniphore Software
+Gupshup Technology
+Sprinklr Inc
+Mindtickle Inc
+Lightspeed
+Nykaa Fashion
+Tekion | tekion
+Zenoti Inc
+Darwinbox Digital
+Leena AI | leenaai
+Rezo.ai | rezo
+Xflow | xflow
+Tazapay | tazapay
+Plivo | plivo
+Exotel Techcom
+MSG91
+Gallabox | gallabox
+Interakt
+WATI | wati, clare
+AiSensy | aisensy
+Kapture CX
+Freshchat
+Verloop | verloop
+Ameyo
+Servify | servify
+Sarvagram
+BlueStacks | bluestacks, now.gg
+Nowgg | nowgg
+Hike
+Koo
+Moj Tech
+ShareChat Tech
+Apna Tech
+Zoho Corp
+Ramco Systems
+Newgen Software
+Intellect Design
+Nucleus Software
+Tally Solutions
+Mad Mobile
+Synup | synup
+Kissflow | kissflow
+Chargebee Technologies
+Facilio | facilio
+Zylker
+Gyan.ai
+Vymo | vymo
+Sixt
+Bounteous
+Tekion Corp
+Uber India
+Atlassian India
+Rakuten
+Mercari
+Paytm Labs
+Swiggy Labs
+Visa India
+American Express India
+LinkedIn India
+Expedia India
+
+# ---------------- added by company-scout (India expansion)
+# slugs below were read from live ATS job URLs found via web search
+Everbridge | everbridge
+Vendavo | vendavo
+Neuron7 | neuron7
+Greenlight | greenlight
+Weekday | weekdayworks
+Endpoint Clinical | endpointclinical
+Safe Security | safe
+Wing | getwingapp
+Diligent | diligentcorporation
+Instawork | instawork
+Sahaj Software | sahajsoftware
+Narvar | narvar
+6sense | 6sense
+AiPrise | aiprise
+Abnormal AI | Abnormal.ai
+CertifyOS | certifyos
+SurveyMonkey | surveyMonkey
+Commure | Commure
+Netgear | netgear
+Minderacraft | minderacraft
+Increasingly | increasingly
+Amagi | amagi
+BestEx Research | bestex-research
+Innominds | innominds-software-private-limited
+Shippeo | Shippeo
+Abstrabit Technologies | AbstrabitTechnologiesPvtLtd
+Sandisk | Sandisk
+Eurofins | Eurofins
+Western Digital | WesternDigital
+Renesas Electronics | RenesasElectronics
+Netomi | netomi
+AHEAD | thinkahead
+ION Group | ion
+Welocalize | weloglobal
+Tala | tala
+Perforce | perforce
+Entrata | entrata
+Onit | onit
+Allata | Allata
+Cin7 | cin7
+Matillion | matillion
+PDI Technologies | pditechnologies
+Sonatype | sonatype
+Veeva Systems | veeva
+Turvo | turvo
+Egen | egen
+Sardine | sardine
+Axelera AI | axelera
+Rearc | rearc
+Litmus | litmus
+OpenGov | opengov
+Kong | kong
+qlub | qlub
+Kandou AI | kandou-ai
+Backbase | workatbackbase
+Crunchyroll | crunchyroll
+Envoy Global | envoyglobalinc
+Capco | capco
+NICE | nice
+Showpad | showpad
+DeepIntent | deepintent
+Max Secure Software | maxsecure
+Guidepoint | guidepoint
+WPP | wpp
+Ownwell | ownwell
+Fluxon | fluxon
+Speechify | speechify
+Anaplan | anaplan
+Boku | boku
+ConnectWise | connectwise
+Galaxy Digital | galaxydigitalservices
+Accelerate People | acceleratepeople
+Modulr | modulrfinance
+Appian | appian
+Platform Science | platformscience
+Insurity | insurityindia
+Zinnia | zinnia
+Simfluent | Simfluent
+Tandems | tandems
+Foxit Software | foxitsoftware
+Distro | distro
+Broccoli AI | broccoli
+Refold AI | refoldai
+UptimeAI | uptimeai
+Avoca | Avoca
+BJAK | bjakcareer
+SentiLink | sentilink
+Netspend | netspend-careers-page
+Wayground | Wayground
+JobTwine | jobtwine
+Omnidian | omnidian
+project44 | project44
+EarnIn | earnin
+Karya | karya
+Enterpret | enterpret
+Nirmata | nirmata
+West Agile Labs | westagilelabs
+Market Logic Software | market-logic-software
+Bynry | bynry
+Lakshya Digital | lakshyadigitalglobal
+Sutherland | Sutherland
+QAD | QADInc
+Mattel | MattelInc
+Acumatica | Acumatica
+Gushwork | gushwork
+Auxia | auxia
+100ms | 100ms
+Saviynt | saviynt
+BusPatrol | buspatrol
+Plane | plane
+LiveRamp | liveramp-inc
+Demandbase | demandbase
+Astronomer | Astronomer
+Zinier | zinier
+CommerceIQ | commerceiq
+Jumio | jumio
+Brainsquare | brainsquare
+TransPerfect | transperfect
+KC Overseas Education | kcoverseaseducation
+DeepHealth | deephealth
+Mactores | mactores
+Brillio | brillio-2
+Portcast | portcast
+Megaport | megaport
+Granica | granica
+Custom Soft | Custom-Soft
+Oteemo | OteemoInc
+Smarsh | smarsh
+Zimperium | zimperium
+CLO Virtual Fashion | clovirtualfashion
+JumpCloud | jumpcloud
+ASAPP | asapp-2
+CSC Generation | cscgeneration-2
+TTEC Digital | ttecdigital
+Talkdesk | talkdesk2
+Ping Identity | pingidentity
+3Y Health | 3y-health
+Pear VC portfolio | pear-vc
+Thera | thera
+Clera | Clera
+Dataleap | dataleap
+Neuroscale AI | neuroscale
+Cambium Networks | cambiumnetworks
+Cyderes | cyderes
+MoonPay | moonpay
+Kobie | kobie
+ValGenesis | valgenesis
+Paytm Payments Services | paytmpayments
+GHX | globalhealthcareexchangeinc
+Redpin | currenciesdirect
+SonicWall | sonicwall
+Lynx Analytics | lynxanalytics
+Ivalua | ivalua
+Energy Exemplar | energyexemplarllc
+Bidgely | bidgely-inc
+Celigo | celigo
+Easyship | easyship
+Mesh | mesh
+OpenFX | openfx
+CrashPlan | crashplan
+Protegrity | protegrity
+Hyde | hyde
+Jellyfish | jellyfishcareers
+# India-hiring companies from portfolio/industry knowledge (slugs, where given, are best guesses)
+Unbxd
+Emeritus
+Bureau
+Mudrex
+Biconomy
+BluSmart
+Shadowfax
+Xpressbees
+ElasticRun
+Jumbotail
+Vahan
+VerSe Innovation | verse, dailyhunt
+Mobile Premier League | mpl
+Gameskraft
+Junglee Games | jungleegames
+JioSaavn
+JioHotstar | hotstar, jiohotstar
+FirstCry
+Ninjacart
+DeHaat
+AgroStar
+Arya.ag | aryaag
+Vegrow
+CropIn
+Bizongo
+GoKwik
+Shopflo
+Route Mobile | routemobile
+Tracxn
+Tavant
+Talentica Software | talentica
+InfoCepts
+Accion Labs | accionlabs
+Crest Data | crestdata
+Synechron
+Xoriant
+Cybage
+QBurst
+Kellton
+GeekyAnts
+Ideas2IT
+HashedIn by Deloitte | hashedin
+Equal Experts | equalexperts
+Workato
+Coursera
+Airbyte
+Contentstack
+Testsigma
+Truecaller
+OLX
+NK Securities | nksecurities
+Media.net | medianet
+Medallia
+Qualtrics
+Branch Metrics | branch
+AppsFlyer
+Affle
+Zeotap
+Integral Ad Science | integralads
+DoubleVerify
+PubMatic
+The Trade Desk | thetradedesk
+GoDaddy
+Model N | modeln
+ServiceTitan
+Procore
+Avalara
+Cvent
+Pegasystems | pega, pegasystems
+BlackLine
+Veritas
+Barracuda
+Forcepoint
+Arctic Wolf | arcticwolf
+Infoblox
+Aviatrix
+JFrog
+Boomi
+athenahealth
+HealthEdge
+Ivanti
+ZoomInfo
+Cloudera
+Aera Technology | aeratechnology
+o9 Solutions | o9solutions
+Planful
+Multiplier
+Phenom | phenompeople
+DevRev
+Zuddl
+Hubilo
+Airmeet
+Toplyne
+Hiver
+SurveySparrow
+BigBinary
+Recruit CRM | recruitcrm
+Keka
+greytHR | greythr
+Qapita
+Digio
+Dukaan
+Bizom
+Salesken
+LimeChat
+SquadStack
+Springworks
+SuperOps
+Nanonets
+Docsumo
+Hyperbots
+Murf AI | murf
+Wobot.ai | wobot
+Rupifi
+Refrens
+StockGro
+Cleartax | cleartax, clear
+DeepSource
+Zenduty
+FlytBase
+Revrag
+Bikayi
+Zolve
+Apna Klub | apnaklub
+Fasal
+Kiwi
+BiteSpeed
+Atomicwork
+Giga ML | gigaml
+Portkey
+Maxim AI | getmaxim
+Dashtoon
+Fireflies.ai | fireflies
+Cashify
+PayNearby
+Eko India Financial | eko
+Easebuzz
+Niyo
+Branch International | branchinternational
+LenDenClub
+Vivifi India | vivifi
+BankBazaar
+Wealthy
+Aye Finance | ayefinance
+FinBox
+Yubi | yubi, credavenue
+KredX
+Progcap
+Recur Club | recurclub
+Tide
+Fyers
+Hyperface
+Medikabazaar
+SigTuple
+Tricog
+Allo Health | allohealth
+Traya
+Mosaic Wellness | mosaicwellness
+BeatO
+Visit Health | visithealth
+Great Learning | greatlearning
+Adda247
+Embibe
+BrightChamps
+PlanetSpark
+Filo
+AlmaBetter
+ConveGenius
+Allen Digital | allendigital
+Toddle
+The Whole Truth | thewholetruth
+Snapdeal
+CaratLane
+BlueStone
+GIVA
+Furlenco
+RentoMojo
+magicpin
+UrbanPiper
+Battery Smart | batterysmart
+ClickPost
+Addverb
+Quick Heal | quickheal
+Appknox
+Astra Security | astra, getastra
+Cyble
+L&T Technology Services | ltts
+Sonata Software | sonata
+Mastek
+Subex
+eMudhra
+MapmyIndia
+IndiaMART
+Justdial
+Tanla Platforms | tanla
+Bobble AI | bobble
+BookMyShow
+Snabbit
+Slikk
+Swish
+First Club | firstclub
+Captain Fresh | captainfresh
+Kirana Club | kiranaclub
+WayCool
+Gan.ai | gan
+Supervity
+UnifyApps
+Level AI | levelai
+QpiAI
+Pixis
+InVideo
+Dubverse
+Facets.cloud | facets
+Devtron
+Last9
+Keploy
+Bito
+Detect Technologies | detecttechnologies
+Zip | ziphq
+Aspire | aspire
+Funding Societies | fundingsocieties
+Xoxoday
+Egnyte
+Zoom
+RingCentral
+8x8
+Genesys
+Sinch
+Infobip
+Meltwater
+Cision
+BrightEdge
+Bloomreach
+commercetools
+Acquia
+Progress Software | progress
+Hyland
+OpenText
+SolarWinds
+Kaseya
+N-able | nable
+BMC Software | bmc
+Flexera
+Tanium
+Tricentis
+Coralogix
+LogicMonitor
+ScienceLogic
+OpsRamp
+Checkmarx
+Black Duck | blackduck
+Uptycs
+Lookout
+SailPoint
+CyberArk
+BeyondTrust
+Delinea
+Keyfactor
+OneTrust
+Securiti | securiti, securitiai
+iMerit
+Aerospike
+RudderStack
+Acceldata
+Lentra
+Factors.ai | factors, factorsai
+MyOperator
+Knowlarity
+Zipy
+Peerlist
+Superset | superset, joinsuperset
+inFeedo | infeedo
+Vantage Circle | vantagecircle
+PeopleStrong
+HROne
+Talview
+Glider AI | glider
+Card91
+Crediwatch
+Arthmate
+Upswing
+Scapia
+Sezzle
+RenewBuy
+Zopper
+OneAssist
+Atlys
+Pickyourtrail
+TBO Tek | tbo, tbotek
+Fareportal
+Sabre
+Times Internet | timesinternet
+Inshorts
+Lokal
+Public App | publicapp
+Gameberry Labs | gameberrylabs
+Moonfrog Labs | moonfrog
+SuperGaming
+Hitwicket
+PlaySimple
+Head Digital Works | headdigitalworks, a23
+Baazi Games | baazigames
+Sportskeeda
+FanCode
+CricHeroes
+Playo
+River | rideriver, river
+Ultraviolette
+Simple Energy | simpleenergy
+Sun Mobility | sunmobility
+Statiq
+Exponent Energy | exponentenergy
+Fluid AI | fluidai
+Ori | oriserve
+Pipeshift
+Zocket
+Bhindi
+Wiom
+CynLr
+Ati Motors | atimotors
+Haber
+5C Network | 5cnetwork
+DoubleTick
+Edifecs
+Infinx
+Cardinality.ai | cardinality
+Clarify Health | clarifyhealth
+Arcadia
+IKS Health | ikshealth
+Nference
+HexaHealth
+Sirion | sirionlabs, sirion
+Amdocs
+Tata Technologies | tatatechnologies
+Calsoft
+Opcito
+Josh Software | joshsoftware
+Coditas
+Saama
+Wolken Software | wolken
+ValueLabs
+Ascendion
+Zemoso
+Kanerika
+ValueMomentum
+Cigniti
+NxtWave
+Simform
+Rapidops
+Bacancy
+Azilen
+eInfochips
+Tatvasoft
+Daffodil Software | daffodil
+Appinventiv
+Successive Digital | successive
+Techment
+Infobeans
+Ness Digital Engineering | ness
+3Pillar Global | 3pillar
+Sigma Infosolutions | sigma
+Clarion Technologies | clarion
+Harbinger Group | harbinger
+Gslab
+Cuelogic
+Nitor Infotech | nitor
+Synerzip
+Velotio Technologies | velotio
+DataArt
+N-iX | nix
+Intellias
+NielsenIQ | NielsenIQ, nielseniq
+Extreme Networks | extremenetworks
+Ribbon Communications | ribbon
+Mavenir
+Parallel Wireless | parallelwireless
+Radisys
+Rambus
+SiFive
+Tenstorrent
+Cerebras Systems | cerebras, cerebrassystems
+SambaNova Systems | sambanova, sambanovasystems
+Ampere Computing | amperecomputing
+Netradyne
+Signifyd
+Envestnet
+Paysafe
+Groupon
+Atomberg
+Noise | noise, gonoise
+Mokobara
+Minimalist | beminimalist
+MyGlamm | myglamm
+Good Glamm Group | goodglammgroup
+HealthKart
+Fittr
+FieldAssist
+Engati
+Bik.ai | bik
+EasyEcom
+Fynd | fynd, gofynd
+Dyte
+VideoSDK | videosdk
+CometChat
+Signeasy
+Leegality
+Devnagri
+Convin
+Unbox Robotics | unboxrobotics
+Infinite Uptime | infiniteuptime
+Digantara
+Dhruva Space | dhruvaspace
+Bellatrix Aerospace | bellatrix
+GalaxEye
+Tonbo Imaging | tonbo
+InCore Semiconductors | incore
+MosChip
+Tessolve
+Ignitarium
+Dolat Capital | dolat
+iRage
+Estee Advisors | esteeadvisors
+Mathisys Advisors | mathisys
+Plutus Research | plutusresearch
+APT Portfolio | aptportfolio
+Futures First | futuresfirst
+Yocket
+Collegedunia
+Careers360
+Imarticus Learning | imarticus
+Hero Vired | herovired
+Kraftshala
+AccioJob
+Crio.Do | crio
+TeamLease
+Cogoport
+Freightify
+ET Money | etmoney
+Klub
+GetVantage
+Shaadi.com | shaadi
+CashKaro
+Rooter
+Loco
+FRND
+STAN | stan, getstan

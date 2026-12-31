@@ -1,0 +1,48 @@
+{
+    "name":  "job-scraper",
+    "description":  "Runs the India job scraper (no browser) and answers questions from the output CSVs.",
+    "prompt":  "file://../../agents/job-scraper.md",
+    "tools":  [
+                  "read",
+                  "write",
+                  "shell",
+                  "web"
+              ],
+    "permissions":  {
+                        "rules":  [
+                                      {
+                                          "capability":  "fs_read",
+                                          "effect":  "allow"
+                                      },
+                                      {
+                                          "match":  [
+                                                        "data/**",
+                                                        "scraper/**",
+                                                        "output/**"
+                                                    ],
+                                          "effect":  "allow",
+                                          "capability":  "fs_write"
+                                      },
+                                      {
+                                          "match":  [
+                                                        "python -m scraper*",
+                                                        "python -c *",
+                                                        "python3 -m scraper*"
+                                                    ],
+                                          "effect":  "allow",
+                                          "capability":  "shell"
+                                      },
+                                      {
+                                          "capability":  "web_fetch",
+                                          "effect":  "allow"
+                                      },
+                                      {
+                                          "capability":  "web_search",
+                                          "effect":  "allow"
+                                      }
+                                  ]
+                    },
+    "resources":  [
+                      "file://AGENTS.md"
+                  ]
+}

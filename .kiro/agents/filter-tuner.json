@@ -1,0 +1,48 @@
+{
+    "name":  "filter-tuner",
+    "description":  "Tunes role/level/location/skill matching rules in scraper/config.py.",
+    "prompt":  "file://../../agents/filter-tuner.md",
+    "tools":  [
+                  "read",
+                  "write",
+                  "shell",
+                  "web"
+              ],
+    "permissions":  {
+                        "rules":  [
+                                      {
+                                          "capability":  "fs_read",
+                                          "effect":  "allow"
+                                      },
+                                      {
+                                          "match":  [
+                                                        "data/**",
+                                                        "scraper/**",
+                                                        "output/**"
+                                                    ],
+                                          "effect":  "allow",
+                                          "capability":  "fs_write"
+                                      },
+                                      {
+                                          "match":  [
+                                                        "python -m scraper*",
+                                                        "python -c *",
+                                                        "python3 -m scraper*"
+                                                    ],
+                                          "effect":  "allow",
+                                          "capability":  "shell"
+                                      },
+                                      {
+                                          "capability":  "web_fetch",
+                                          "effect":  "allow"
+                                      },
+                                      {
+                                          "capability":  "web_search",
+                                          "effect":  "allow"
+                                      }
+                                  ]
+                    },
+    "resources":  [
+                      "file://AGENTS.md"
+                  ]
+}
